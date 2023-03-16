@@ -1,0 +1,5 @@
+Welcome to the SG7021-Assignment3 wiki!
+
+A barber is a person whose occupation is mainly to cut, dress, groom, style and shave men's and boy's hair or beards. A barber's place of work is known as a "barbershop" or a "barber's". Historically barbershops were also places of social interaction and public discourse. In some instances, barbershops were also public fora. They were the locations of open debates, voicing public concerns, and engaging citizens in discussions about contemporary issues.
+
+In modern times, the term "barber" is used both as a professional title and to refer to hairdressers who specialize in men's hair. Historically, all hairdressers were considered barbers. In the 20th century, the profession of cosmetology branched off from barbering, and today hairdressers may be licensed as either barbers or cosmetologists. Barbers differ with respect to where they work, which services they are licensed to provide, and what name they use to refer to themselves. Part of this terminology difference depends on the regulations in a given location.
